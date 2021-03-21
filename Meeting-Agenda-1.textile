@@ -1,17 +1,19 @@
 Meeting Agenda
 Date/Location: 30-October-2019 in Discord
-Information Updates/Reminders
+
+##Information Updates/Reminders
 =============================
 1. The next 6-8 weeks, we are going to work on a project.
 2.Everyone should be able to use git, github wiki’s, Trello, Discord.
-Decisions Needed
+
+##Decisions Needed
 ================
 1. Decision about the programming language that the team will use
 in the project.
 2. Decision about the frameworks (for implementation purposes)
 that the team will use in the project.
 
-General Items
+##General Items
 =============
 1. Need a Trello board created for this project and team. The team members will post actions and other details there. Columns used need to be decided. Someone needs to create and invite other team members.
 2. Need a workspace in Discord project to track the time the team

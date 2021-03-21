@@ -5,6 +5,7 @@ Attendees :  Shadman Sakib (SS), Talukder Abdullah Al Talha (Abd), Irin Sultana 
        
         Start Time : 9.44pm                            End Time : 10.12pm
 
+
 *Decisions 
       •	python standard format for coding will be used as Coding standard for the project.(sample format is uploaded in discord and GitHub Wiki).
 
@@ -14,11 +15,12 @@ Attendees :  Shadman Sakib (SS), Talukder Abdullah Al Talha (Abd), Irin Sultana 
 
 
 
-
 *Actions
 
 •Complete use case diagram.
+
 •Complete Use case details.
+
 •Complete UI draft for each function.
 
 

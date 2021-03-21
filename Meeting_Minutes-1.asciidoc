@@ -16,6 +16,6 @@ Actions
 
 Action Allocated team members deadline.
 
-               Action	    Allocated team members	                Deadline
-               Action 1	Shadman Sakib, Talukder Abdullah Al Talha, Irin Sultana	           21-03-2021
-               Action 2	Shadman Sakib, Talukder Abdullah Al Talha, Irin Sultana	           21-03-2021
+             Action	            Allocated team members	                            Deadline
+            Action 1	Shadman Sakib, Talukder Abdullah Al Talha, Irin Sultana	           21-03-2021
+            Action 2	Shadman Sakib, Talukder Abdullah Al Talha, Irin Sultana	           21-03-2021

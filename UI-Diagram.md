@@ -12,3 +12,6 @@ UI for Homepage
 
 UI for Cartlist
 ![](https://github.com/shadmansakib2209/Cse327/blob/main/Cartlist%205.jpg)
+
+UI for Order Now Page
+![](https://github.com/shadmansakib2209/Cse327/blob/main/Order%20Now%206.jpg)

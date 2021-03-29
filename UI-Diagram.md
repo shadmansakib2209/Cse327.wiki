@@ -15,3 +15,6 @@ UI for Cartlist
 
 UI for Order Now Page
 ![](https://github.com/shadmansakib2209/Cse327/blob/main/Order%20Now%206.jpg)
+
+Ui for Logout Page
+![](https://github.com/shadmansakib2209/Cse327/blob/main/Logout%207.jpg)

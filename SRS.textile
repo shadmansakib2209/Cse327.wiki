@@ -82,7 +82,34 @@ Assume that this is a distributed eLaundry system, and it is used these applicat
 
 Chapter 3: Requirements
 3.1 	Functional Requirements
-When user sign-up, user need to put their username, email, and password and submit it using the form and the data will be stored in a database server could log in with their username and password into their account. User can select their items and add those items to the cart. For placing an order user need to go to the order now page by clicking the order now button, and he/she need to select the payment method and place an order User can see their order history by going into my order page
+1. As a User
+In this project we can laundry our daily cloths by online. At first we have to sign up and then log in with user 
+name and password to enter the system.
+ I need to sign up. I will need a username, email, and password to sign up .
+ Then I can log in with an email and password. If username and password doesn’t match I will 
+not be able to enter in the system.
+2. As a user
+I want to see all the products with the price on the homepage.
+ I want to added to the cart button beside every product. Each item I add to my cart will be added 
+to the cart.
+ I need to see the product details like product name, price, and category.
+3. As a userIn this feature I want to see what I have put in the cart.
+ I want that cart holds the items which I chooses. 
+ I need to remove an item by selecting the delete button.
+4. As a User
+I want to see the total price and the delivery methods. 
+ I want to pay in cash on delivery or online payment. 
+ I need to add comments in the comment box. 
+ I would like to see the total price which is the sum of net price and delivery charge.
+5. As a User:
+By this feature we can view our ordered cloths for laundry.
+ I will see my order history by going into my order page.
+ I will see my order items, payment details, categories, addresses.
+6. As a User
+ I need to log out of the system
+
+
+
 3.2      Non Functional Requirements
 ●	Cost: Do not need any money to develop the project; skill is enough.
 ●	Performance: This project will be very efficient and do not time-consuming.

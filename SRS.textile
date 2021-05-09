@@ -1,6 +1,6 @@
 
 "SRS Pdf":https://github.com/shadmansakib2209/Cse327/blob/main/Software-RequirementsSpecification-for-eLaundry.pdf
-
+"SRS Pdf updated": https://github.com/shadmansakib2209/Cse327/blob/main/Software-RequirementsSpecification-for-eLaundry%20updated.pdf
 
 
 
